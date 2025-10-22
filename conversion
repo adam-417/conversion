@@ -1,0 +1,13 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        string numberAsText = "42";
+
+        int number = int.Parse(numberAsText);
+
+        Console.WriteLine(number);
+    }
+}
